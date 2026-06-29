@@ -193,14 +193,14 @@ export default function HomeSection({ setCurrentTab }: HomeSectionProps) {
               <div className="flex gap-3.5">
                 <div className="w-5.5 h-5.5 bg-violet-500/10 rounded-full flex items-center justify-center shrink-0 border border-violet-500/20 text-violet-400 text-xs font-bold mt-0.5">✓</div>
                 <p>
-                  Velocity Supplies is a premier enterprise supplier specializing in commercial **Electrical, reliable Hardware, and heavy-duty Industrial Supplies** for advanced plants, healthcare hubs, and corporate sectors.
+                  Velocity Supplies is a premier enterprise supplier specializing in commercial <strong className="text-white font-semibold">Electrical, reliable Hardware, and heavy-duty Industrial Supplies</strong> for advanced plants, healthcare hubs, and corporate sectors.
                 </p>
               </div>
 
               <div className="flex gap-3.5">
                 <div className="w-5.5 h-5.5 bg-violet-500/10 rounded-full flex items-center justify-center shrink-0 border border-violet-500/20 text-violet-400 text-xs font-bold mt-0.5">✓</div>
                 <p>
-                  Through our dedicated operational segments, we design and produce tailored staff outfits (**Velocity Stitch**), premium gift sets (**Velocity Giveaways**), and spacious **corporate event brand sets**.
+                  Through our dedicated operational segments, we design and produce tailored staff outfits (<strong className="text-white font-semibold">Velocity Stitch</strong>), premium gift sets (<strong className="text-white font-semibold">Velocity Giveaways</strong>), and spacious <strong className="text-white font-semibold">corporate event brand sets</strong>.
                 </p>
               </div>
 
@@ -212,20 +212,20 @@ export default function HomeSection({ setCurrentTab }: HomeSectionProps) {
               </div>
             </div>
 
-            <div className="flex gap-8 mt-10 p-5 glass-card rounded-2xl border border-white/10 w-full">
-              <div className="text-center flex-1">
-                <span className="text-3xl font-black text-white block">14+</span>
-                <span className="text-[10px] uppercase tracking-wider text-slate-400">Mean Lead Days</span>
+            <div className="flex gap-3 sm:gap-6 md:gap-8 mt-10 p-4 sm:p-5 glass-card rounded-2xl border border-white/10 w-full">
+              <div className="text-center flex-1 min-w-0">
+                <span className="text-xl sm:text-2xl md:text-3xl font-black text-white block">14+</span>
+                <span className="text-[8px] sm:text-[10px] uppercase tracking-wider text-slate-400 leading-tight block">Mean Lead Days</span>
               </div>
               <div className="border-r border-white/10"></div>
-              <div className="text-center flex-1">
-                <span className="text-3xl font-black text-white block">200+</span>
-                <span className="text-[10px] uppercase tracking-wider text-slate-400">Vetted Manufacturers</span>
+              <div className="text-center flex-1 min-w-0">
+                <span className="text-xl sm:text-2xl md:text-3xl font-black text-white block">200+</span>
+                <span className="text-[8px] sm:text-[10px] uppercase tracking-wider text-slate-400 leading-tight block">Vetted Manufacturers</span>
               </div>
               <div className="border-r border-white/10"></div>
-              <div className="text-center flex-1">
-                <span className="text-3xl font-black text-white block">1,200+</span>
-                <span className="text-[10px] uppercase tracking-wider text-slate-400">Sourcing Units</span>
+              <div className="text-center flex-1 min-w-0">
+                <span className="text-xl sm:text-2xl md:text-3xl font-black text-white block">1,200+</span>
+                <span className="text-[8px] sm:text-[10px] uppercase tracking-wider text-slate-400 leading-tight block">Sourcing Units</span>
               </div>
             </div>
           </div>
