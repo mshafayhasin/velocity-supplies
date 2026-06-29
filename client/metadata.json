@@ -1,0 +1,6 @@
+{
+  "name": "Velocity Supplies",
+  "description": "Velocity Supplies is a premium corporate general order supplier and service provider specializing in Electrical, Hardware, Industrial, HVAC, Textile (Velocity Stitch), Promotional Giveaways, and Event Branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
